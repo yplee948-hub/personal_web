@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="About Youngpyung Lee — experience, education, and interests."
+    />
+    <title>About Me — Youngpyung Lee</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="page-header">
+      <h1 class="title-main">About Me</h1>
+    </header>
+
+    <main id="main">
+      <!-- Gallery: swap src in /assets/ for your own photos -->
+      <section class="gallery" aria-label="Photo gallery">
+        <figure class="gallery-card">
+          <div class="gallery-frame">
+            <img
+              src="assets/gallery-1.svg"
+              alt="Youngpyung with teammates"
+              width="280"
+              height="360"
+              loading="lazy"
+            />
+          </div>
+        </figure>
+        <figure class="gallery-card">
+          <div class="gallery-frame">
+            <img
+              src="assets/gallery-2.svg"
+              alt="Youngpyung portrait"
+              width="280"
+              height="360"
+              loading="lazy"
+            />
+          </div>
+        </figure>
+        <figure class="gallery-card">
+          <div class="gallery-frame">
+            <img
+              src="assets/gallery-3.svg"
+              alt="Youngpyung with friends"
+              width="280"
+              height="360"
+              loading="lazy"
+            />
+          </div>
+        </figure>
+        <figure class="gallery-card">
+          <div class="gallery-frame">
+            <img
+              src="assets/gallery-4.svg"
+              alt="Youngpyung at graduation"
+              width="280"
+              height="360"
+              loading="lazy"
+            />
+          </div>
+        </figure>
+      </section>
+
+      <section class="section who" aria-labelledby="who-heading">
+        <div class="layout-two">
+          <h2 id="who-heading" class="who-title">Who is he</h2>
+          <div class="who-body">
+            <p>
+              I’m <strong>Youngpyung Lee</strong>, a graduate student at the
+              University of Washington’s
+              <strong>Global Innovation Exchange (GIX)</strong> and a
+              <strong>Student Ambassador</strong> for the program. Over the last
+              several years I’ve led cross-functional work in marketing,
+              operations, and government—turning messy stakeholder needs into
+              clear processes, campaigns people actually respond to, and
+              measurable outcomes.
+            </p>
+            <p>
+              I care about how teams use data without losing the human story:
+              from building Zero VFX’s first structured marketing pipeline, to
+              growing franchise performance at Sundaesilrok with localized
+              promotions, to coordinating policy bureau operations in Korea’s
+              Ministry of Labor and Employment. Today I’m focused on design
+              thinking, building with hardware and software, and shipping
+              products that hold up in the real world.
+            </p>
+            <p class="who-links">
+              <a
+                href="https://www.linkedin.com/in/youngpyunglee/"
+                rel="noopener noreferrer"
+                >LinkedIn</a
+              >
+              ·
+              <a href="mailto:yplee948@uw.edu">yplee948@uw.edu</a>
+              ·
+              <a
+                href="https://github.com/youngpyunglee"
+                rel="noopener noreferrer"
+                >GitHub</a
+              >
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section charts" aria-labelledby="charts-heading">
+        <h2 id="charts-heading" class="visually-hidden">
+          Personality and interests
+        </h2>
+        <div class="layout-two charts-grid">
+          <div class="chart-block">
+            <h3 class="subsection-title">Personality</h3>
+            <div class="radar-wrap" role="img" aria-label="Personality radar chart">
+              <svg
+                class="radar-svg"
+                viewBox="0 0 320 300"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <defs>
+                  <linearGradient id="radarFill" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#c084fc" />
+                    <stop offset="55%" stop-color="#f472b6" />
+                    <stop offset="100%" stop-color="#fb7185" />
+                  </linearGradient>
+                </defs>
+                <!-- grid -->
+                <g stroke="rgba(0,0,0,0.08)" fill="none" stroke-width="1">
+                  <polygon
+                    points="160,48 238,92 238,188 160,232 82,188 82,92"
+                  />
+                  <polygon
+                    points="160,68 222,102 222,178 160,212 98,178 98,102"
+                  />
+                  <polygon
+                    points="160,88 206,112 206,168 160,192 114,168 114,112"
+                  />
+                </g>
+                <!-- axes -->
+                <g stroke="rgba(0,0,0,0.12)" stroke-width="1">
+                  <line x1="160" y1="130" x2="160" y2="48" />
+                  <line x1="160" y1="130" x2="238" y2="92" />
+                  <line x1="160" y1="130" x2="238" y2="188" />
+                  <line x1="160" y1="130" x2="160" y2="232" />
+                  <line x1="160" y1="130" x2="82" y2="188" />
+                  <line x1="160" y1="130" x2="82" y2="92" />
+                </g>
+                <!-- data shape (approximate profile) -->
+                <polygon
+                  fill="url(#radarFill)"
+                  fill-opacity="0.55"
+                  stroke="#a855f7"
+                  stroke-width="2"
+                  points="160,58 228,96 220,182 160,218 100,176 94,98"
+                />
+                <text x="160" y="38" text-anchor="middle" class="radar-label">
+                  Strategic
+                </text>
+                <text x="252" y="96" text-anchor="start" class="radar-label">
+                  Collaborative
+                </text>
+                <text x="248" y="200" text-anchor="start" class="radar-label">
+                  Analytical
+                </text>
+                <text x="160" y="268" text-anchor="middle" class="radar-label">
+                  Reliable
+                </text>
+                <text x="72" y="200" text-anchor="end" class="radar-label">
+                  Curious
+                </text>
+                <text x="68" y="96" text-anchor="end" class="radar-label">
+                  Creative
+                </text>
+              </svg>
+            </div>
+          </div>
+          <div class="chart-block">
+            <h3 class="subsection-title">Interest</h3>
+            <div class="interest-hub" role="img" aria-label="Interest diagram">
+              <svg
+                class="interest-svg"
+                viewBox="0 0 320 300"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <defs>
+                  <linearGradient id="hubGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#c084fc" />
+                    <stop offset="100%" stop-color="#f472b6" />
+                  </linearGradient>
+                </defs>
+                <circle
+                  cx="160"
+                  cy="150"
+                  r="72"
+                  fill="url(#hubGrad)"
+                  opacity="0.9"
+                />
+                <circle cx="160" cy="150" r="44" fill="white" opacity="0.25" />
+                <!-- orbit icons as simple shapes + emoji text via foreignObject optional - use circles with letters -->
+                <g class="orbit-icons">
+                  <circle cx="160" cy="48" r="18" fill="#fff" stroke="#e9d5ff" />
+                  <text x="160" y="54" text-anchor="middle" class="orbit-emoji">📷</text>
+                  <circle cx="252" cy="104" r="18" fill="#fff" stroke="#e9d5ff" />
+                  <text x="252" y="110" text-anchor="middle" class="orbit-emoji">✈️</text>
+                  <circle cx="252" cy="196" r="18" fill="#fff" stroke="#e9d5ff" />
+                  <text x="252" y="202" text-anchor="middle" class="orbit-emoji">📊</text>
+                  <circle cx="160" cy="252" r="18" fill="#fff" stroke="#e9d5ff" />
+                  <text x="160" y="258" text-anchor="middle" class="orbit-emoji">💡</text>
+                  <circle cx="68" cy="196" r="18" fill="#fff" stroke="#e9d5ff" />
+                  <text x="68" y="202" text-anchor="middle" class="orbit-emoji">🎓</text>
+                  <circle cx="68" cy="104" r="18" fill="#fff" stroke="#e9d5ff" />
+                  <text x="68" y="110" text-anchor="middle" class="orbit-emoji">💻</text>
+                </g>
+                <text
+                  x="160"
+                  y="158"
+                  text-anchor="middle"
+                  class="hub-center-text"
+                >
+                  Interests
+                </text>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="zero-band" aria-hidden="true">
+        <div class="zero-inner">
+          <div class="zero-rings" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </div>
+          <p class="zero-word">ZERO</p>
+        </div>
+      </section>
+
+      <section class="section work" id="work" aria-labelledby="work-heading">
+        <h2 id="work-heading" class="section-title">Work Experience</h2>
+        <div class="layout-two work-cols">
+          <div>
+            <article class="role">
+              <h3 class="role-title">Marketing Coordinator</h3>
+              <p class="role-meta">ZERO VFX · Feb 2020 – Feb 2021</p>
+              <ul>
+                <li>
+                  Built the studio’s first structured marketing pipeline for
+                  repeatable campaigns across creative and production.
+                </li>
+                <li>
+                  Ran 15 targeted content campaigns; helped lift qualified site
+                  traffic from core industry clients by 42.7%.
+                </li>
+                <li>
+                  Partnered with artists, producers, and leadership on inbound
+                  leads—contributing to six new studio contracts.
+                </li>
+              </ul>
+            </article>
+            <article class="role">
+              <h3 class="role-title">Social Media Marketing Intern</h3>
+              <p class="role-meta">ZERO VFX · Jun 2019 – Dec 2019</p>
+              <ul>
+                <li>
+                  Tracked engagement and behaviors weekly for the senior producer.
+                </li>
+                <li>
+                  Implemented content marketing that increased leads to Zero’s
+                  social channels.
+                </li>
+                <li>
+                  Researched digital trends and competitors; coordinated legal
+                  review of messaging.
+                </li>
+              </ul>
+            </article>
+          </div>
+          <div>
+            <article class="role">
+              <h3 class="role-title">Student Ambassador</h3>
+              <p class="role-meta">University of Washington · Sep 2025 – Present</p>
+              <ul>
+                <li>
+                  Routes stakeholder inquiries and designs clearer inquiry
+                  tracking; aligns teams on unified workflows and light
+                  automation.
+                </li>
+              </ul>
+            </article>
+            <article class="role">
+              <h3 class="role-title">Operation Assistant</h3>
+              <p class="role-meta">University of Washington · Sep 2025 – Present</p>
+              <ul>
+                <li>
+                  Coordinates front-desk operations and external events—logistics,
+                  communication, and a consistent visitor experience.
+                </li>
+              </ul>
+            </article>
+            <article class="role">
+              <h3 class="role-title">Marketing Consultant</h3>
+              <p class="role-meta">Sundaesilrok · Jan 2024 – Aug 2025</p>
+              <ul>
+                <li>
+                  Led growth strategy for 18 franchise branches; localized
+                  promotions using POS and demographic insights—about +33%
+                  average monthly sales on targeted branches.
+                </li>
+              </ul>
+            </article>
+            <article class="role">
+              <h3 class="role-title">Administrative Coordinator</h3>
+              <p class="role-meta">
+                Ministry of Labor and Employment (KR) · Mar 2022 – Dec 2024
+              </p>
+              <ul>
+                <li>
+                  Coordinated six internal teams in the Employment Service Policy
+                  Bureau—documents, scheduling, supply, and HQ communication.
+                </li>
+              </ul>
+            </article>
+            <article class="role">
+              <h3 class="role-title">Marketing Intern</h3>
+              <p class="role-meta">Asiana Airlines · Aug 2014 – Mar 2015</p>
+              <ul>
+                <li>
+                  Social campaigns (Facebook, Instagram) and Naver blog narrative
+                  marketing for destinations; contributed ideas later used in
+                  broader customer strategy.
+                </li>
+              </ul>
+            </article>
+            <h3 class="role-title role-title-inline">Advanced technology skills</h3>
+            <ul class="skill-tags">
+              <li>Domo</li>
+              <li>Google Analytics</li>
+              <li>HubSpot (Content &amp; Inbound)</li>
+              <li>Web design (HRD Korea)</li>
+              <li>Photoshop (Advanced)</li>
+            </ul>
+          </div>
+        </div>
+        <div class="logo-row" aria-label="Organizations">
+          <span class="logo-pill">ZERO VFX</span>
+          <span class="logo-pill">University of Washington</span>
+          <span class="logo-pill">Domo</span>
+          <span class="logo-pill">Asiana Airlines</span>
+          <span class="logo-pill">Ministry of Labor (KR)</span>
+          <span class="logo-pill">Sundaesilrok</span>
+        </div>
+      </section>
+
+      <section class="section extra" id="extra" aria-labelledby="extra-heading">
+        <h2 id="extra-heading" class="section-title">Extra Curricular Activities</h2>
+        <div class="layout-two">
+          <div>
+            <article class="eco-item">
+              <h3 class="eco-title">Global Innovation Exchange (GIX)</h3>
+              <p>
+                M.S. cohort work spanning design thinking, user research,
+                entrepreneurship, digital/physical interfaces, prototyping, and
+                machine learning—building toward technology products with global
+                context.
+              </p>
+            </article>
+            <article class="eco-item">
+              <h3 class="eco-title">Data-driven decisions with Domo</h3>
+              <p>
+                Domo certification (2019) as a foundation for dashboards and
+                operational reporting; applied similar rigor in franchise
+                marketing and studio campaigns.
+              </p>
+            </article>
+            <article class="eco-item">
+              <h3 class="eco-title">Student Ambassador &amp; operations</h3>
+              <p>
+                Represents GIX/UW to prospective students and partners while
+                improving how inquiries move through the program.
+              </p>
+            </article>
+          </div>
+          <div>
+            <article class="eco-item">
+              <h3 class="eco-title">Community service</h3>
+              <p>
+                <strong>Youth With a Mission</strong> (2015): mission voyage to
+                the Marshall Islands—delivered food and medical supplies,
+                supported a medical campaign on Ebeye, and helped raise
+                awareness around sanitation and diet.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section education" id="education" aria-labelledby="edu-heading">
+        <h2 id="edu-heading" class="section-title">Education</h2>
+        <div class="layout-two edu-grid">
+          <figure class="edu-photo">
+            <img
+              src="assets/education.svg"
+              alt="Youngpyung in graduation regalia"
+              width="420"
+              height="560"
+              loading="lazy"
+            />
+          </figure>
+          <div class="edu-copy">
+            <article class="edu-block">
+              <h3>University of Washington</h3>
+              <p class="edu-degree">
+                M.S., Global Innovation Exchange (Technology Innovation)
+              </p>
+              <p class="edu-years">2025 – 2027 · Seattle, WA</p>
+              <p>
+                Interdisciplinary program combining design thinking, technology
+                development, and entrepreneurship—including studios in user
+                research, programming for digital and physical interfaces,
+                fabrication, sensors, and ML/signal processing.
+              </p>
+            </article>
+            <article class="edu-block">
+              <h3>Bentley University</h3>
+              <p class="edu-degree">Undergraduate studies</p>
+              <p>
+                Foundation in marketing, analytics, and business
+                communication—supporting later work in content marketing, campaign
+                operations, and cross-functional leadership.
+              </p>
+              <p class="edu-note">
+                Update this block with your exact degree name and years from your
+                transcript or résumé if your instructor expects precise wording.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="page-footer">
+      <div class="footer-mark" aria-hidden="true">YPL</div>
+      <p class="footer-fine">
+        <span id="year"></span> Youngpyung Lee · Bellevue, WA
+      </p>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

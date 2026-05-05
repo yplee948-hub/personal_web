@@ -1,0 +1,496 @@
+:root {
+  --bg: #ffffff;
+  --ink: #333333;
+  --muted: #666666;
+  --line: rgba(0, 0, 0, 0.08);
+  --orange: #ff5c1a;
+  --orange-deep: #e24d0f;
+  --max: 1120px;
+  --pad-section: clamp(3rem, 6vw, 5rem);
+  --font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--muted);
+  background: var(--bg);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0.75rem;
+  padding: 0.5rem 1rem;
+  background: var(--ink);
+  color: #fff;
+  z-index: 100;
+  font-weight: 600;
+}
+
+.skip-link:focus {
+  left: 0.75rem;
+}
+
+a {
+  color: var(--orange-deep);
+  font-weight: 500;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  color: var(--orange);
+}
+
+.page-header {
+  padding: clamp(2.5rem, 5vw, 4rem) 1.25rem 2rem;
+  text-align: center;
+}
+
+.title-main {
+  margin: 0;
+  font-size: clamp(2.75rem, 6vw, 4.25rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+}
+
+/* --- Gallery --- */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(0.75rem, 2vw, 1.25rem);
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0 1.25rem 2.5rem;
+}
+
+.gallery-card {
+  margin: 0;
+}
+
+.gallery-frame {
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--orange);
+  box-shadow: 0 16px 40px rgba(255, 92, 26, 0.22);
+  aspect-ratio: 280 / 360;
+}
+
+.gallery-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (max-width: 900px) {
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .gallery {
+    grid-template-columns: 1fr;
+    max-width: 320px;
+  }
+}
+
+/* --- Sections --- */
+.section {
+  padding: var(--pad-section) 1.25rem;
+  border-top: 1px solid var(--line);
+}
+
+.layout-two {
+  max-width: var(--max);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr);
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  align-items: start;
+}
+
+@media (max-width: 800px) {
+  .layout-two {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Who is he */
+.who {
+  border-top: none;
+  padding-top: 2rem;
+}
+
+.who-title {
+  margin: 0;
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ink);
+  line-height: 1;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  max-height: 420px;
+  justify-self: start;
+}
+
+@media (max-width: 800px) {
+  .who-title {
+    writing-mode: horizontal-tb;
+    transform: none;
+    max-height: none;
+    margin-bottom: 0.5rem;
+  }
+}
+
+.who-body p {
+  margin: 0 0 1.1rem;
+  text-align: justify;
+  hyphens: auto;
+  color: var(--muted);
+}
+
+.who-body strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.who-links {
+  text-align: left !important;
+  margin-top: 1.25rem !important;
+  font-size: 0.95rem;
+}
+
+/* Charts */
+.charts {
+  border-top: 1px solid var(--line);
+}
+
+.charts-grid {
+  align-items: stretch;
+}
+
+.subsection-title {
+  margin: 0 0 1rem;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.radar-wrap,
+.interest-hub {
+  background: #fafafa;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 1rem;
+}
+
+.radar-svg,
+.interest-svg {
+  width: 100%;
+  max-width: 360px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+.radar-label {
+  fill: var(--muted);
+  font-size: 11px;
+  font-family: var(--font);
+  font-weight: 500;
+}
+
+.orbit-emoji {
+  font-size: 14px;
+}
+
+.hub-center-text {
+  fill: #fff;
+  font-family: var(--font);
+  font-size: 11px;
+  font-weight: 600;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* ZERO band — grayscale only on background layer */
+.zero-band {
+  position: relative;
+  min-height: clamp(220px, 38vw, 380px);
+  overflow: hidden;
+  background: #1a1a1a;
+}
+
+.zero-band::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(
+      rgba(0, 0, 0, 0.55),
+      rgba(0, 0, 0, 0.55)
+    ),
+    url("https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=2000&q=70");
+  background-size: cover;
+  background-position: center;
+  filter: grayscale(1);
+  z-index: 0;
+}
+
+.zero-inner {
+  position: relative;
+  z-index: 1;
+  min-height: clamp(220px, 38vw, 380px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 1rem;
+}
+
+.zero-rings {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.zero-rings span {
+  position: absolute;
+  border: 2px solid rgba(255, 255, 255, 0.35);
+  border-radius: 50%;
+  aspect-ratio: 1;
+}
+
+.zero-rings span:nth-child(1) {
+  width: min(72vw, 520px);
+}
+.zero-rings span:nth-child(2) {
+  width: min(56vw, 400px);
+}
+.zero-rings span:nth-child(3) {
+  width: min(40vw, 280px);
+}
+
+.zero-word {
+  position: relative;
+  z-index: 2;
+  margin: 0;
+  font-size: clamp(3rem, 12vw, 7rem);
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  color: #fff;
+  text-shadow: 0 8px 40px rgba(0, 0, 0, 0.45);
+}
+
+/* Work */
+.section-title {
+  margin: 0 0 2.5rem;
+  text-align: center;
+  font-size: clamp(1.75rem, 3vw, 2.25rem);
+  font-weight: 800;
+  color: var(--ink);
+  letter-spacing: -0.02em;
+}
+
+.work-cols {
+  margin-bottom: 2.5rem;
+}
+
+.role {
+  margin-bottom: 2rem;
+}
+
+.role:last-child {
+  margin-bottom: 0;
+}
+
+.role-title {
+  margin: 0 0 0.25rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.role-title-inline {
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.role-meta {
+  margin: 0 0 0.65rem;
+  font-size: 0.875rem;
+  color: #888;
+  font-weight: 500;
+}
+
+.role ul {
+  margin: 0;
+  padding-left: 1.15rem;
+}
+
+.role li {
+  margin-bottom: 0.45rem;
+}
+
+.skill-tags {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.skill-tags li {
+  padding: 0.35rem 0.75rem;
+  background: #f4f4f4;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.logo-row {
+  max-width: var(--max);
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.65rem 1rem;
+  padding-top: 0.5rem;
+}
+
+.logo-pill {
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--ink);
+  background: #fff;
+}
+
+/* Extra curricular */
+.eco-item {
+  margin-bottom: 2rem;
+}
+
+.eco-item:last-child {
+  margin-bottom: 0;
+}
+
+.eco-title {
+  margin: 0 0 0.5rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.eco-item p {
+  margin: 0;
+}
+
+/* Education */
+.edu-grid {
+  align-items: center;
+}
+
+.edu-photo {
+  margin: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #eee;
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.08);
+}
+
+.edu-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.edu-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.edu-block h3 {
+  margin: 0 0 0.35rem;
+  font-size: 1.2rem;
+  color: var(--ink);
+}
+
+.edu-degree {
+  margin: 0 0 0.2rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.edu-years {
+  margin: 0 0 0.75rem;
+  font-size: 0.9rem;
+  color: #888;
+}
+
+.edu-block p {
+  margin: 0 0 0.65rem;
+}
+
+.edu-note {
+  font-size: 0.85rem;
+  color: #999;
+  font-style: italic;
+}
+
+.page-footer {
+  padding: 3rem 1.25rem 2.5rem;
+  text-align: center;
+  border-top: 1px solid var(--line);
+}
+
+.footer-mark {
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  font-size: 0.75rem;
+  color: #ccc;
+  margin-bottom: 0.75rem;
+}
+
+.footer-fine {
+  margin: 0;
+  font-size: 0.8125rem;
+  color: #aaa;
+}
